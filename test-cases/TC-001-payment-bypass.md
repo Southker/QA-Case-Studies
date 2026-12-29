@@ -1,8 +1,8 @@
 # TC-001: Plan must not upgrade without a completed Stripe payment
 
-**Module:** Billing / Stripe Checkout
-**Type:** Security, negative test
-**Priority:** High
+**Module:** Billing / Stripe Checkout;
+**Type:** Security, negative test;
+**Priority:** High;
 **Severity if it fails:** Critical
 
 ## Objective
