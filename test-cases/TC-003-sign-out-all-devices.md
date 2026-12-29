@@ -30,3 +30,4 @@ password logs the user out on other browsers and devices.
 - Logging in with the old password fails, and the new password works.
 
 ## Actual result
+-
