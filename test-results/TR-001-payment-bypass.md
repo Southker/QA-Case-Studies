@@ -33,6 +33,3 @@ Checkout session does not upgrade the user's plan.
 
 ## Test result
 - Passed
-## Test Result 
-
-* Passed
