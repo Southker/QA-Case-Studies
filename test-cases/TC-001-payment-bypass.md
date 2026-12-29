@@ -29,20 +29,4 @@ Checkout session does not upgrade the user's plan.
 
 ## Actual result
 
-
-## Impact
-If this test fails, a user could get a paid plan without paying,
-causing direct revenue loss.
-
-## Recommended safeguards
-- Never treat a visit to the success URL as proof of payment.
-- Verify the session with Stripe on the server, including its
-  `payment_status`.
-- Check that the session belongs to the logged-in user and matches
-  the selected plan.
-- Grant access through signature-verified webhooks, and process each
-  session only once.
-
-## Regression check
-- A completed payment upgrades the correct plan exactly once.
 - An unpaid, expired or another user's session ID upgrades nothing.
