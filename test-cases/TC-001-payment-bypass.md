@@ -28,4 +28,3 @@ Checkout session does not upgrade the user's plan.
 - No paid features, invoice or payment record are created.
 
 ## Actual result
-- 
