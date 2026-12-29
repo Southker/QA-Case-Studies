@@ -3,19 +3,17 @@ Real bugs, clearly explained: what broke, why it matters, how to reproduce it an
 
 ## Findings
 
-| # | Title | Type | Severity |
-|---|-------|------|----------|
-| 1 | To be added | | |
-| 2 | To be added | | |
-| 3 | To be added | | |
+| # | Title | Type | Severity | Report | Test case |
+|---|-------|------|----------|--------|-----------|
+| 1 | "Sign out of all devices" leaves other sessions logged in | Security, session management | High | [TR-003](test-results/TR-003-sign-out-all-devices.md) | [TC-003](test-cases/TC-003-sign-out-all-devices.md) |
+| 2 | AI caption generation fails when a post has a link | Functional | High | [TR-002](test-results/TR-002-send-to-ai.md) | [TC-002](test-cases/TC-002-send-to-ai.md) |
+| 3 | Success popup shown for an unpaid checkout (plan not upgraded) | Security, payment validation | Low | [TR-001](test-results/TR-001-payment-bypass.md) | [TC-001](test-cases/TC-001-payment-bypass.md) |
 
-## Each report covers
+## What you'll find
 
-- Summary and impact
-- Environment
-- Steps to reproduce
-- Expected and actual result
-- Suggested fix and regression test
+- **Test cases:** objective, preconditions, steps and expected result
+- **Test results:** what actually happened and pass or fail status
+- Impact and suggested fixes for the failures
 
 ## Note
 
