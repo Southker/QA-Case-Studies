@@ -1,8 +1,8 @@
 # TC-002: Send a saved post to AI to generate a caption
 
-**Module:** Posts / AI captioning
-**Type:** Functional, positive test
-**Priority:** High
+**Module:** Posts / AI captioning;
+**Type:** Functional, positive test;
+**Priority:** High;
 
 ## Objective
 Verify that sending a saved post to AI creates a draft with a caption
