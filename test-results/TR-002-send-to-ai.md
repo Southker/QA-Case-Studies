@@ -37,6 +37,11 @@ that suits the image.
   filename. This broke the workflow, which terminated automatically
   with no error message.
 
+## Impact
+Users cannot generate a caption for a post that includes a link, so no
+AI draft is produced for it. Because no error message appears, they may
+not know the process failed or why, and may keep waiting or retrying.
+
 ## Suggested fix
 - Keep the link in its own field and do not use it to build the
   filename.
