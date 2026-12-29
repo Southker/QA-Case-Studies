@@ -2,7 +2,7 @@
 
 **Module:** Posts / AI captioning;
 **Type:** Functional, positive test;
-**Priority:** High;
+**Priority:** High
 
 ## Objective
 Verify that sending a saved post to AI creates a draft with a caption
