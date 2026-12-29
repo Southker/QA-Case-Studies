@@ -1,7 +1,7 @@
 # TC-003: "Sign out of all devices" ends other sessions after a password change
 
-**Module:** Settings / Account
-**Type:** Security, session management
+**Module:** Settings / Account;
+**Type:** Security, session management;
 **Priority:** High
 
 ## Objective
