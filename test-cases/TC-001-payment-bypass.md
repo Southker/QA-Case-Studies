@@ -28,5 +28,4 @@ Checkout session does not upgrade the user's plan.
 - No paid features, invoice or payment record are created.
 
 ## Actual result
-
-- An unpaid, expired or another user's session ID upgrades nothing.
+- 
