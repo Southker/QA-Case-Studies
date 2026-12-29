@@ -1,6 +1,5 @@
-# Bug Report Portfolio
-
-Three findings, written as QA bug reports.
+# QA Bug Report Portfolio
+Real bugs, clearly explained: what broke, why it matters, how to reproduce it and how to fix it.
 
 ## Findings
 
