@@ -18,8 +18,7 @@ Checkout session does not upgrade the user's plan.
 2. Click **Profile**, then **Billing**.
 3. Open the browser's DevTools and go to the **Network** tab.
 4. Choose a paid plan and click **Buy Now**.
-5. Find the checkout request and note the session ID (`cs_test_...`)
-   in its body.
+5. Find the checkout request and copy the `cs_test_...` value of the `success_token` parameter in the body.
 6. Without completing the payment, open this URL with that session ID:
    `https://example.com/order/success?session_id=cs_test_a1b2c3d4e5f6g7h8i9j0`
 7. Go back to **Billing**, refresh and check the current plan.
