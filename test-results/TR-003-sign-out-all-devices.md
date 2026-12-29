@@ -48,6 +48,3 @@ of all devices.
 
 ## Severity
 - High
-
-
-if any change is needed add accordingly in the report
